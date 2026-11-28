@@ -130,7 +130,8 @@ EDA was performed using Pandas, Matplotlib and Seaborn to understand customer ch
 
 ### 5.4 Churn by Contract Type
 
-![Churn by Contract](assets/churn_by_contract.png)
+<img width="781" height="747" alt="image" src="https://github.com/user-attachments/assets/517635a5-a92f-4483-854d-678ff61d4785" />
+
 
 **Visualization:** Count Plot with Churn as Hue
 
