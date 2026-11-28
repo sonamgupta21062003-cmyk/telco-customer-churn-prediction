@@ -118,7 +118,8 @@ EDA was performed using Pandas, Matplotlib and Seaborn to understand customer ch
 
 ### 5.3 Internet Service Distribution
 
-![Internet Service Distribution](assets/internet_service_distribution.png)
+<img width="772" height="587" alt="image" src="https://github.com/user-attachments/assets/b89ed8b8-e762-49ce-8ee4-dee6ae4d5de0" />
+
 
 **Visualization:** Count Plot
 
