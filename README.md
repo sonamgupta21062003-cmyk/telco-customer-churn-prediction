@@ -131,7 +131,8 @@ EDA was performed using Pandas, Matplotlib and Seaborn to understand customer ch
 
 ### 5.4 Churn by Contract Type
 
-<img width="781" height="747" alt="image" src="https://github.com/user-attachments/assets/517635a5-a92f-4483-854d-678ff61d4785" />
+
+<img width="731" height="542" alt="image" src="https://github.com/user-attachments/assets/8deb12f1-1982-4edd-9409-071893c25339" />
 
 
 **Visualization:** Count Plot with Churn as Hue
@@ -155,7 +156,7 @@ Month-to-month customers have a substantially higher churn rate than customers o
 
 ### 5.5 Churn by Payment Method
 
-![Churn by Payment Method](assets/churn_by_payment_method.png)
+<img width="781" height="747" alt="image" src="https://github.com/user-attachments/assets/517635a5-a92f-4483-854d-678ff61d4785" />
 
 **Visualization:** Count Plot with Churn as Hue
 
