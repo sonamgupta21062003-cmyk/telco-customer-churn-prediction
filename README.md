@@ -91,7 +91,8 @@ EDA was performed using Pandas, Matplotlib and Seaborn to understand customer ch
 
 ### 5.1 Customer Gender Distribution
 
-![Gender Distribution](assets/gender_distribution.png)
+<img width="722" height="570" alt="image" src="https://github.com/user-attachments/assets/a762e58c-d19a-491a-819a-f336aeb50e3b" />
+
 
 **Visualization:** Count Plot
 
