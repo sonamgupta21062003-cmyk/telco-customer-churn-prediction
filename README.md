@@ -105,7 +105,8 @@ EDA was performed using Pandas, Matplotlib and Seaborn to understand customer ch
 
 ### 5.2 Contract Distribution
 
-![Contract Distribution](assets/contract_distribution.png)
+<img width="736" height="561" alt="image" src="https://github.com/user-attachments/assets/a88fdb15-4f60-48be-a1c9-bf9e88b3d134" />
+
 
 **Visualization:** Count Plot
 
