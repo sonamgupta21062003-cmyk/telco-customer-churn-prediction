@@ -176,7 +176,8 @@ Electronic check customers form an important high-churn segment.
 
 ### 5.6 Monthly Charges vs Customer Churn
 
-![Monthly Charges vs Churn](assets/monthly_charges_vs_churn.png)
+<img width="798" height="556" alt="image" src="https://github.com/user-attachments/assets/67242cf8-ca6a-4ee9-b63a-f5cce5b7d4b7" />
+
 
 **Visualization:** Box Plot
 
@@ -441,7 +442,9 @@ This project demonstrates an end-to-end machine learning workflow, from customer
 
 It shows how customer analytics can support more informed retention strategies and data-driven business decisions.
 
----
+## 🚀 Live Demo
+
+[https://telco-customer-churn-prediction-5zhhrapptviy9jlrzzdw2q.streamlit.app/]
 
 **Author:** Sonam Gupta  
 **Project:** Telco Customer Churn Prediction  
