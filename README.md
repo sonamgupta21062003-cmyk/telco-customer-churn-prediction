@@ -301,7 +301,8 @@ The model identifies 64% of actual churn customers in the test set. This provide
 
 ## 10. Model Explainability — SHAP
 
-![SHAP Summary Plot](assets/shap_summary.png)
+<img width="1161" height="872" alt="image" src="https://github.com/user-attachments/assets/ef3e2340-7f63-42e1-b41a-0ed33b856bbd" />
+
 
 **Technique:** SHAP (SHapley Additive exPlanations)
 
