@@ -1,5 +1,10 @@
 # Telco Customer Churn Prediction
 
+## 🛠️ Tech Stack & Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)![XGBoost](https://img.shields.io/badge/XGBoost-189B64?style=for-the-badge)![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+
 An end-to-end machine learning project that analyzes customer behavior, identifies churn patterns, compares classification models, and predicts customers who are likely to discontinue their telecom services.
 
 **Built with:** Python · SQL · Pandas · NumPy · Scikit-learn · XGBoost · SMOTE · Streamlit
@@ -302,6 +307,7 @@ The model identifies 64% of actual churn customers in the test set. This provide
 ## 10. Model Explainability — SHAP
 
 <img width="1161" height="872" alt="image" src="https://github.com/user-attachments/assets/ef3e2340-7f63-42e1-b41a-0ed33b856bbd" />
+<img width="978" height="300" alt="image" src="https://github.com/user-attachments/assets/9ddbb16e-50aa-4338-9162-4dd875d4af44" />
 
 
 **Technique:** SHAP (SHapley Additive exPlanations)
@@ -446,6 +452,9 @@ It shows how customer analytics can support more informed retention strategies a
 ## 🚀 Live Demo
 
 [https://telco-customer-churn-prediction-5zhhrapptviy9jlrzzdw2q.streamlit.app/]
+
+<img width="1890" height="807" alt="image" src="https://github.com/user-attachments/assets/99793df4-d9b9-4678-94d1-b1ea2e42198a" />
+
 
 **Author:** Sonam Gupta  
 **Project:** Telco Customer Churn Prediction  
